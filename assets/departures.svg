@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1065 516" width="1065" height="516" role="img" aria-labelledby="t d">
 <title id="t">Departures: what Alberto is shipping</title>
-<desc id="d">A split-flap departures board. Cloudpylon: WEB, on time; Cs2Sticker: WEB, on time; Parfumalia: WEB, on time; Rumis: WEB and IOS, boarding; Outfity: WEB and IOS, boarding; Trenes Ahora: WEB and IOS, boarding; Transportes Granada: WEB and IOS, boarding; Peckly: IOS, boarding.</desc>
+<desc id="d">A split-flap departures board. Cloudpylon: WEB, on time; Cs2Sticker: WEB, on time; Parfumalia: WEB, on time; Rumis: WEB and IOS, boarding; Outfity: WEB and IOS, boarding; Trenes Ahora: WEB and IOS, boarding; Transporte Granada: WEB and IOS, boarding; Peckly: IOS, boarding.</desc>
 <style>
 .c{fill:#1c2027}.h{stroke:#0b0d10;stroke-width:1.4}
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:700}
@@ -236,15 +236,15 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",mo
 <g class="f" style="animation-delay:0.54s"><rect class="c" x="237" y="372" width="24" height="34" rx="3"/><text class="n" x="249.0" y="397.0" text-anchor="middle">R</text><line class="h" x1="237" y1="389.0" x2="261" y2="389.0"/></g>
 <g class="f" style="animation-delay:0.56s"><rect class="c" x="264" y="372" width="24" height="34" rx="3"/><text class="n" x="276.0" y="397.0" text-anchor="middle">T</text><line class="h" x1="264" y1="389.0" x2="288" y2="389.0"/></g>
 <g class="f" style="animation-delay:0.58s"><rect class="c" x="291" y="372" width="24" height="34" rx="3"/><text class="n" x="303.0" y="397.0" text-anchor="middle">E</text><line class="h" x1="291" y1="389.0" x2="315" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.61s"><rect class="c" x="318" y="372" width="24" height="34" rx="3"/><text class="n" x="330.0" y="397.0" text-anchor="middle">S</text><line class="h" x1="318" y1="389.0" x2="342" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.64s"><rect class="c" x="345" y="372" width="24" height="34" rx="3"/><line class="h" x1="345" y1="389.0" x2="369" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.66s"><rect class="c" x="372" y="372" width="24" height="34" rx="3"/><text class="n" x="384.0" y="397.0" text-anchor="middle">G</text><line class="h" x1="372" y1="389.0" x2="396" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.69s"><rect class="c" x="399" y="372" width="24" height="34" rx="3"/><text class="n" x="411.0" y="397.0" text-anchor="middle">R</text><line class="h" x1="399" y1="389.0" x2="423" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.71s"><rect class="c" x="426" y="372" width="24" height="34" rx="3"/><text class="n" x="438.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="426" y1="389.0" x2="450" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.73s"><rect class="c" x="453" y="372" width="24" height="34" rx="3"/><text class="n" x="465.0" y="397.0" text-anchor="middle">N</text><line class="h" x1="453" y1="389.0" x2="477" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.76s"><rect class="c" x="480" y="372" width="24" height="34" rx="3"/><text class="n" x="492.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="480" y1="389.0" x2="504" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.79s"><rect class="c" x="507" y="372" width="24" height="34" rx="3"/><text class="n" x="519.0" y="397.0" text-anchor="middle">D</text><line class="h" x1="507" y1="389.0" x2="531" y2="389.0"/></g>
-<g class="f" style="animation-delay:0.81s"><rect class="c" x="534" y="372" width="24" height="34" rx="3"/><text class="n" x="546.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="534" y1="389.0" x2="558" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.61s"><rect class="c" x="318" y="372" width="24" height="34" rx="3"/><line class="h" x1="318" y1="389.0" x2="342" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.64s"><rect class="c" x="345" y="372" width="24" height="34" rx="3"/><text class="n" x="357.0" y="397.0" text-anchor="middle">G</text><line class="h" x1="345" y1="389.0" x2="369" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.66s"><rect class="c" x="372" y="372" width="24" height="34" rx="3"/><text class="n" x="384.0" y="397.0" text-anchor="middle">R</text><line class="h" x1="372" y1="389.0" x2="396" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.69s"><rect class="c" x="399" y="372" width="24" height="34" rx="3"/><text class="n" x="411.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="399" y1="389.0" x2="423" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.71s"><rect class="c" x="426" y="372" width="24" height="34" rx="3"/><text class="n" x="438.0" y="397.0" text-anchor="middle">N</text><line class="h" x1="426" y1="389.0" x2="450" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.73s"><rect class="c" x="453" y="372" width="24" height="34" rx="3"/><text class="n" x="465.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="453" y1="389.0" x2="477" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.76s"><rect class="c" x="480" y="372" width="24" height="34" rx="3"/><text class="n" x="492.0" y="397.0" text-anchor="middle">D</text><line class="h" x1="480" y1="389.0" x2="504" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.79s"><rect class="c" x="507" y="372" width="24" height="34" rx="3"/><text class="n" x="519.0" y="397.0" text-anchor="middle">A</text><line class="h" x1="507" y1="389.0" x2="531" y2="389.0"/></g>
+<g class="f" style="animation-delay:0.81s"><rect class="c" x="534" y="372" width="24" height="34" rx="3"/><line class="h" x1="534" y1="389.0" x2="558" y2="389.0"/></g>
 <g class="f" style="animation-delay:0.36s"><rect class="c" x="588" y="372" width="24" height="34" rx="3"/><text class="p" x="600.0" y="397.0" text-anchor="middle">W</text><line class="h" x1="588" y1="389.0" x2="612" y2="389.0"/></g>
 <g class="f" style="animation-delay:0.39s"><rect class="c" x="615" y="372" width="24" height="34" rx="3"/><text class="p" x="627.0" y="397.0" text-anchor="middle">E</text><line class="h" x1="615" y1="389.0" x2="639" y2="389.0"/></g>
 <g class="f" style="animation-delay:0.41s"><rect class="c" x="642" y="372" width="24" height="34" rx="3"/><text class="p" x="654.0" y="397.0" text-anchor="middle">B</text><line class="h" x1="642" y1="389.0" x2="666" y2="389.0"/></g>

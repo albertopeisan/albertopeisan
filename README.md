@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/albertopeinadosantana/"><img src="assets/linkedin.svg" width="32" height="32" alt="Alberto Peinado Santana on LinkedIn"></a>
 </p>
 
-<img src="assets/departures.svg" width="100%" alt="Departures board: Cloudpylon, CS2Sticker and Parfumalia are live on the web; Rumis, Outfity, Trenes Ahora, Transportes Granada and Peckly have public iOS betas on TestFlight.">
+<img src="assets/departures.svg" width="100%" alt="Departures board: Cloudpylon, CS2Sticker and Parfumalia are live on the web; Rumis, Outfity, Trenes Ahora, Transporte Granada and Peckly have public iOS betas on TestFlight.">
 
 </div>
 
@@ -51,8 +51,8 @@ Every project, where to use it today, and where to try the apps before they reac
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/transportegranada.png" width="52" height="52" alt=""></td>
-      <td><strong>Transportes Granada</strong><br>Granada's urban buses and metro, live, plus the interurban bus timetable.</td>
-      <td><a href="https://transportegranada.com">transportegranada.com&nbsp;↗</a><br><br><a href="https://testflight.apple.com/join/eq4FwS9j"><img src="assets/testflight-badge.svg" width="150" height="44" alt="Join the Transportes Granada beta on TestFlight"></a></td>
+      <td><strong>Transporte Granada</strong><br>Granada's urban buses and metro, live, plus the interurban bus timetable.</td>
+      <td><a href="https://transportegranada.com">transportegranada.com&nbsp;↗</a><br><br><a href="https://testflight.apple.com/join/eq4FwS9j"><img src="assets/testflight-badge.svg" width="150" height="44" alt="Join the Transporte Granada beta on TestFlight"></a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/peckly.png" width="52" height="52" alt=""></td>
